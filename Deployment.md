@@ -1,3 +1,5 @@
+# EVERYTHING HERE IS CURRENTLY NOT TRUE
+
 hoc_home is currently running on Uberspace.de
 
 You can ask for ssh access if you're a member.
