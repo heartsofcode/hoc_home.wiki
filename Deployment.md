@@ -2,6 +2,10 @@ hoc_home is currently running on Uberspace.de
 
 You can ask for ssh access if you're a member.
 
+## Production config
+
+On Uberspace, all secrets config variables production are stored in `~/.bash_profile`.
+
 ## Supervisor.d
 
 There is a hoc_home service running through Supervisor.d.
